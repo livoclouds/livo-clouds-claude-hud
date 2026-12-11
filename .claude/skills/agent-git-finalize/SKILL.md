@@ -151,7 +151,7 @@ This is a reminder for the human reviewer only. Do not modify the tracker yourse
 
 ## Step 3 — Push
 
-Run `git fetch origin` first to detect remote divergence.
+Run `git fetch --no-recurse-submodules origin` first to detect remote divergence.
 
 Then push with retry logic — up to **3 attempts** with exponential back-off:
 
@@ -330,7 +330,7 @@ git ls-remote --heads origin <branch-name>
 ### Step 6A-5 — Prune remote-tracking refs
 
 ```bash
-git fetch --prune
+git fetch --no-recurse-submodules --prune origin
 ```
 
 Always run this step after confirmed deletion, regardless of which path (6A-2 or 6A-4) confirmed it.
@@ -340,7 +340,7 @@ Always run this step after confirmed deletion, regardless of which path (6A-2 or
 ## Step 6B — Resolve Conflicts
 
 ```bash
-git fetch origin main
+git fetch --no-recurse-submodules origin main
 git merge origin/main
 ```
 
