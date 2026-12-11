@@ -59,7 +59,7 @@ Render this table at Step 9, before the PR Delivery Block. Every executed step g
 | 5.5 | CI checks                      | ✅ | All checks passed |
 | 6   | Merged to main                 | ✅ | Squash merge |
 | 6′  | Remote branch deleted          | ✅ | Verified via `git ls-remote` |
-| 6″  | Remote refs pruned             | ✅ | `git fetch --prune` |
+| 6″  | Remote refs pruned             | ✅ | `git fetch --no-recurse-submodules --prune origin` |
 | 7   | Worktree removed               | ✅ | `<worktree-path>` |
 | 7′  | Local branch deleted           | ✅ | `<branch>` |
 | 8   | Cleanup verified (×2)          | ✅ | Worktree dir · worktree list · local branch |
@@ -160,7 +160,7 @@ Time    : 2026-05-23T09:32:00Z
 | 5.5 | CI checks                      | ✅ | All checks passed |
 | 6   | Merged to main                 | ✅ | Squash merge |
 | 6′  | Remote branch deleted          | ✅ | Verified via `git ls-remote` |
-| 6″  | Remote refs pruned             | ✅ | `git fetch --prune` |
+| 6″  | Remote refs pruned             | ✅ | `git fetch --no-recurse-submodules --prune origin` |
 | 7   | Worktree removed               | ✅ | `.claude/worktrees/phase-3-sse-stream` |
 | 7′  | Local branch deleted           | ✅ | `worktree-phase-3-sse-stream` |
 | 8   | Cleanup verified (×2)          | ✅ | Worktree dir · worktree list · local branch |

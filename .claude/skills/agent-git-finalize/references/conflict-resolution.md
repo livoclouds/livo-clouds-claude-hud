@@ -20,7 +20,7 @@ This file defines how to handle merge conflicts during Step 6B.
 
 ```bash
 # 1. Fetch latest main
-git fetch origin main
+git fetch --no-recurse-submodules origin main
 
 # 2. Merge main into current branch
 git merge origin/main
@@ -113,7 +113,7 @@ Conflicts : <list of files that could not be resolved automatically>
 
 Manual resolution required. Steps for the user:
 
-1. git fetch origin
+1. git fetch --no-recurse-submodules origin
 2. git checkout <branch-name>
 3. git merge origin/main
 4. Resolve conflicts in the listed files (see "When to Stop and Ask" above)
